@@ -1,3 +1,1 @@
-<a href="https://portfolio.prodakshens.ru"><picture><source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg"><img src="hero-light.svg" width="100%" alt="Код превращается в сайт с 3D"></picture></a>
-
-<a href="https://layers.prodakshens.ru"><picture><source media="(prefers-color-scheme: dark)" srcset="sreda-dark.webp"><img src="sreda-light.webp" width="100%" alt="Среда. Лендинг: здание в 3D раскрывается по прокрутке"></picture></a>
+<a href="https://portfolio.prodakshens.ru"><picture><source media="(prefers-color-scheme: dark)" type="image/avif" srcset="gorod-dark.avif"><source media="(prefers-color-scheme: dark)" srcset="gorod-dark.webp"><source type="image/avif" srcset="gorod-light.avif"><img src="gorod-light.webp" width="100%" alt="3D-город из моей активности на GitHub: каждый день это участок, чем больше сделано, тем выше дом"></picture></a>
